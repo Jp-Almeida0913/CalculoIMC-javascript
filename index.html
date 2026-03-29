@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculo Índice de Massa Corporal</title>
+</head>
+
+<body>
+
+<h1>Indice de Massa Corporal</h1>
+
+<h2>Tabela IMC</h2>
+<p>
+Menos do que 18,5 | Abaixo do peso<br>
+Entre 18,5 e 24,9 | Peso normal<br>
+Entre 25 e 29,9 | Sobrepeso<br>
+Entre 30 e 34,9 | Obesidade grau 1<br>
+Entre 35 e 39,9 | Obesidade grau 2<br>
+Mais do que 40 | Obesidade grau 3
+</p>
+
+<h2>Calcule seu IMC</h2>
+
+<form>
+
+<label>Altura em metros (ex: 1.76):</label>
+<input type="number" id="altura" placeholder="Altura" step="0.01">
+
+<br><br>
+
+<label>Peso em quilogramas (ex: 76.7):</label>
+<input type="number" id="peso" placeholder="Peso" step="0.1">
+
+<br><br>
+
+<button type="submit" id="btn">Enviar</button>
+
+</form>
+
+<h2>Resultado:</h2>
+
+<h3 id="resultadoIMCNumero"></h3>
+<h3 id="resultadoIMCTexto"></h3>
+
+</body>
+<script src="/script.js"></script>
+</html>
