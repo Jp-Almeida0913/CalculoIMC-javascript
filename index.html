@@ -22,27 +22,20 @@ Mais do que 40 | Obesidade grau 3
 
 <h2>Calcule seu IMC</h2>
 
-<form>
-
+<form class="form" method="post">
 <label>Altura em metros (ex: 1.76):</label>
-<input type="number" id="altura" placeholder="Altura" step="0.01">
-
+<input type="text" id="altura" placeholder="Altura" step="0.01">
 <br><br>
-
 <label>Peso em quilogramas (ex: 76.7):</label>
-<input type="number" id="peso" placeholder="Peso" step="0.1">
-
+<input type="text" id="peso" placeholder="Peso" step="0.1">
 <br><br>
-
 <button type="submit" id="btn">Enviar</button>
-
 </form>
 
-<h2>Resultado:</h2>
-
-<h3 id="resultadoIMCNumero"></h3>
-<h3 id="resultadoIMCTexto"></h3>
-
+<div class="resultado">
+<h3 id="imc"></h3>
+<h3 id="msg"></h3>
+</div>
 </body>
 <script src="/script.js"></script>
 </html>
